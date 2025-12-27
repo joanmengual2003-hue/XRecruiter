@@ -1,0 +1,12 @@
+{
+  "name": "xrecruiter",
+  "version": "1.0.1",
+  "description": "Bot de reclutamiento para X Escuadrón",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
